@@ -4,7 +4,7 @@
   "description": "GitHub Action for generating Allure v3 test reports",
   "private": true,
   "dependencies": {
-    "allure": "3.0.1"
+    "allure": "3.1.0"
   },
   "repository": {
     "type": "git",
